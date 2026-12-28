@@ -1,6 +1,9 @@
 # quant-research-toolkit
 
-![tests](https://github.com/Ade-omole/quant-research-toolkit/actions/workflows/tests.yml/badge.svg)
+[![tests](https://github.com/Ade-omole/quant-research-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Ade-omole/quant-research-toolkit/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+![last commit](https://img.shields.io/github/last-commit/Ade-omole/quant-research-toolkit)
 
 Python tools for testing systematic trading strategies honestly: performance metrics, significance tests that account for multiple trials, factor models, bootstrap risk ranges, portfolio rebalancing and walk-forward parameter selection.
 
