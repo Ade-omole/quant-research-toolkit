@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-research-toolkit"
+version = "0.1.0"
+description = "Tools for testing systematic trading strategies: metrics, significance, factor models, bootstrap, portfolios, walk-forward."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Adekanmi Daniel Omole"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "statsmodels>=0.14"]
+
+[tool.setuptools.packages.find]
+include = ["quant_research_toolkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::RuntimeWarning"]
